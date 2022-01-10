@@ -9,5 +9,5 @@
 
 # Text 
 ### I am chetan from BVB college 
-My hobbies are to play online games 
+hobbies : playing online games 
 
