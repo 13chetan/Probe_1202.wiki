@@ -1,5 +1,5 @@
 # Table 
-|Sr no |Name|Surname|address|
+|Sr no |Name|Surname|Address|
 |------|----|-------|-------|
 |1|Chetan|Kamble|Hubli 
 |2|Abhishek|Chavan|Hubli
