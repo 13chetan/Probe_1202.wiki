@@ -5,7 +5,7 @@
 |2|Abhishek|Chavan|Hubli
 
 # Image 
-![](https://images.app.goo.gl/bEeEPcyqSf5qQ1f66)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShRJovF_YVbpaiQxM1fXacd3xoS4kqu2k16g&usqp=CAU)
 
 # Text 
 ### I am chetan from BVB college 
