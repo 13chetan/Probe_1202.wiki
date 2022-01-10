@@ -10,5 +10,6 @@
 # Text 
 ### I am chetan from BVB college 
 Hobbies : playing online games 
-Intrests: Reading novels 
+
+Intrests : Reading novels 
 
